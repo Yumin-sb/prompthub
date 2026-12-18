@@ -1,0 +1,27 @@
+{
+  "name": "prompthub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PromptHub - AI 提示词灵感库（Vue3 + Express + SQLite 全栈项目）",
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "install:web": "npm --prefix web install",
+    "seed": "node server/src/seed.js",
+    "backup": "node server/scripts/backup.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
